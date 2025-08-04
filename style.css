@@ -1,0 +1,238 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.4;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: rgb(142, 220, 219);
+}
+
+h1, h2, h3 {
+    color: #333;
+    text-align: center;
+}
+
+/* Header */
+header {
+    background-color: #47cde5;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.tagline {
+    font-style: italic;
+}
+
+/* About Section */
+#about {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #f4f4f4;
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+.about-container {
+    display: inline-block;
+    max-width: 600px;
+}
+
+/* Skills Section */
+#skills {
+    padding: 50px 20px;
+    background-color: #fff;
+    text-align: center;
+}
+
+#skills ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+#skills li {
+    display: inline;
+    margin: 10px 20px;
+    font-size: 1.2em;
+}
+
+/* Projects Section */
+#projects {
+    padding: 50px 20px;
+    background-color: #f4f4f4;
+}
+
+.projects-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.project {
+    background: white;
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin: 10px;
+    text-align: center;
+    width: 300px;
+}
+
+.project img {
+    width: 100%;
+    height: auto;
+}
+
+/* Resume Section */
+#resume {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+#resume a {
+    font-size: 1.2em;
+    color: #4CAF50;
+    text-decoration: none;
+}
+
+#resume a:hover {
+    text-decoration: underline;
+}
+
+/* Contact Section */
+#contact {
+    padding: 50px 20px;
+    background-color: #fff;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+    font-size: 0.9em;
+}body {
+    font-family: Arial, sans-serif;
+    line-height: 1.4;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1, h2, h3 {
+    color: #333;
+    text-align: center;
+}
+
+/* Header */
+header {
+    background-color: #47cde5;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.tagline {
+    font-style: italic;
+}
+
+/* About Section */
+#about {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #f4f4f4;
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+.about-container {
+    display: inline-block;
+    max-width: 600px;
+}
+
+/* Skills Section */
+#skills {
+    padding: 50px 20px;
+    background-color: #fff;
+    text-align: center;
+}
+
+#skills ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+#skills li {
+    display: inline;
+    margin: 10px 20px;
+    font-size: 1.2em;
+}
+
+/* Projects Section */
+#projects {
+    padding: 50px 20px;
+    background-color: #f4f4f4;
+}
+
+.projects-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.project {
+    background: white;
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin: 10px;
+    text-align: center;
+    width: 300px;
+}
+
+.project img {
+    width: 100%;
+    height: auto;
+}
+
+/* Resume Section */
+#resume {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+#resume a {
+    font-size: 1.2em;
+    color: #4CAF50;
+    text-decoration: none;
+}
+
+#resume a:hover {
+    text-decoration: underline;
+}
+
+/* Contact Section */
+#contact {
+    padding: 50px 20px;
+    background-color: #fff;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+    font-size: 0.9em;
+}
